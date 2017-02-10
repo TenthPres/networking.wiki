@@ -13,5 +13,5 @@ This project seeks to make WiFi available to the congregation wherever it is ava
 * Analysis of whether web content filtering should be implemented on this network. 
 
 ## Hardware Purchases Needed
-<strike>1 RaspberryPi (to run authentication software)</strike> (Already purchased)
-Other hardware included in Staff WiFi Project
+* <strike>1 RaspberryPi (to run authentication software)</strike> (Already purchased)
+* Other hardware included in Staff WiFi Project
