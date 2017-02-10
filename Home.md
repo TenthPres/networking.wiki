@@ -10,6 +10,17 @@ The IT Committee seeks to support the work of church staff, lay leaders, and mem
 * [Congregation WiFi](../wiki/Project:-Congregation-WiFi)
 * [1710 & Carriage House Integration](../wiki/Project:-1710-&-Carriage-House-Integration)
 
-## Current Topology
-(Partial)
-![Current Topology](http://kurtz.es/tenth/networking/topology.png)
+## System Overview
+There are several VLANs and logically independent but connected networks throughout the campus.  See [the list of VLANs and Subnets](../wiki/VLANs-and-Subnets) for the full overview. 
+
+There are currently three WiFi SSIDs.  For the overview of how these are configured and used, see [the WiFi overview](../wiki/WiFi-Overview)
+
+### Network Topology
+Tenth's history of merging together old buildings has lended itself well to distributing network infrastructure throughout the campus.  There are four primary switch closets, with a fifth intended in the Carriage House. 
+
+Recent additions and replacements of network infrastructure use the UniFi platform from Ubiquiti.  Currently, that includes switches in Delancey, Catacombs, and CtrlRm.  Switches have already been purchased for Ten, but have not yet arrived, and thus have not been configured or installed. 
+
+Wireless Access Points are also all of the UniFi family. 
+
+#### UniFi Network Topology
+![UniFi Current Topology](http://kurtz.es/tenth/networking/topology.png)
