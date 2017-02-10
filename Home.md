@@ -11,6 +11,11 @@ The IT Committee seeks to support the work of church staff, lay leaders, and mem
 * [Congregation WiFi](../wiki/Project:-Congregation-WiFi)
 * [1710 & Carriage House Integration](../wiki/Project:-1710-&-Carriage-House-Integration)
 
+## Future Projects
+* Network cable installation in Carriage House (2017?)
+* Server Replacement (2018?)
+* Switch & Router Replacement (2026-2028)
+
 ## System Overview
 There are several VLANs and logically independent but connected networks throughout the campus.  See [the list of VLANs and Subnets](../wiki/VLANs-and-Subnets) for the full overview. 
 
@@ -19,7 +24,7 @@ There are currently three WiFi SSIDs.  For the overview of how these are configu
 ### Network Topology
 Tenth's history of merging together old buildings has lended itself well to distributing network infrastructure throughout the campus.  There are four primary switch closets, with a fifth intended in the Carriage House. 
 
-Recent additions and replacements of network infrastructure use the UniFi platform from Ubiquiti.  Currently, that includes switches in Delancey, Catacombs, and CtrlRm.  Switches have already been purchased for Ten, but have not yet arrived, and thus have not been configured or installed. 
+Recent additions and replacements of network infrastructure use the UniFi platform from Ubiquiti.  Currently, that includes switches in Delancey, Middle, and CtrlRm.  Switches have already been purchased for Ten, but have not yet arrived, and thus have not been configured or installed. 
 
 Wireless Access Points are also all of the UniFi family. 
 
