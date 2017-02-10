@@ -4,7 +4,7 @@
 | City School   | --          | *doesn't matter* | 90    |   |
 | Mgmt          | --          | 192.168.0.1/22   | --    |   |
 | Office        | Tenth Staff | 10.0.0.10/24     | 10    | VLAN assigned to wireless clients dynamically  |
-| Residents     | Tenth Staff | 10.0.1.10/24     | 12    | Doesn't yet exist |
+| Residents     | Tenth Staff | 10.40.0.10/24    | 40    | Doesn't yet exist |
 | Phones        | --          | *doesn't matter* | 200   |   |
 | Public        | Tenth       | 10.30.0.1/16     | 30    |   |
 | Tech          | Kurtz Tech  | 10.20.0.100/22   | 20    | SSID to be merged into Tenth Staff with dynamic VLAN assignment  |
