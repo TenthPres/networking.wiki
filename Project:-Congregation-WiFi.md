@@ -1,5 +1,6 @@
 ## Justification
 This project has three motivations: 
+
 1. With [the deployment of Staff WiFi](../wiki/Project:-Staff-WiFi), there are minimal additional hardware needs.  
 2. WiFi is a really nice thing to have, especially for those with tight data budgets.
 3. Requiring congregants to sign in with their device provides a (limited) window into congregant attendance patterns, which are otherwise difficult to track. 
