@@ -9,3 +9,7 @@ The IT Committee seeks to support the work of church staff, lay leaders, and mem
 * [Staff WiFi](../wiki/Project:-Staff-WiFi)
 * [Congregation WiFi](../wiki/Project:-Congregation-WiFi)
 * [1710 & Carriage House Integration](../wiki/Project:-1710-&-Carriage-House-Integration)
+
+## Current Topology
+(Partial)
+![Current Topology](http://kurtz.es/tenth/networking/topology.png)
