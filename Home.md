@@ -6,4 +6,6 @@ The goal of this wiki is to document existing infrastructure, as well as plans a
 The IT Committee seeks to support the work of church staff, lay leaders, and members by planning and deploying networking infrastructure for Tenth's campus. 
 
 ## Current Projects
-* [Connections to Carriage House & 1710](../wiki/Project:-1710-&-Carriage-House-Integration)
+* [Staff WiFi](../wiki/Project:-Staff-WiFi)
+* [Congregation WiFi](../wiki/Project:-Congregation-WiFi)
+* [1710 & Carriage House Integration](../wiki/Project:-1710-&-Carriage-House-Integration)
