@@ -12,8 +12,8 @@ This project provides the hardware for, but is otherwise separate from [the Cong
 * Configuration of Tenth laptops to authenticate to WiFi
 
 ## Hardware Purchases Needed
-* <strike>5 Access Points</strike>
-* <strike>1 US-48-750 Switch (Delancey)</strike>
-* <strike>1 US-24-500 Switch (Catacombs)</strike>
-* <strike>1 system controller</strike>
-* <strike>Assorted Cat6 patch cables</strike>
+* <strike>5 Access Points</strike> (Already purchased)
+* <strike>1 US-48-750 Switch (Delancey)</strike> (Already purchased)
+* <strike>1 US-24-500 Switch (Catacombs)</strike> (Already purchased)
+* <strike>1 system controller</strike> (Already purchased)
+* <strike>Assorted Cat6 patch cables</strike> (Already purchased)
