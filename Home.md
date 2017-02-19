@@ -28,5 +28,7 @@ Recent additions and replacements of network infrastructure use the UniFi platfo
 
 Wireless Access Points are also all of the UniFi family. 
 
+The Topology of UniFi devices is shown below.  A more thorough (but still incomplete) [topology is here](http://kurtz.es/tenth/networking/largerTopology.svg). 
+
 #### UniFi Network Topology
-![UniFi Current Topology](http://kurtz.es/tenth/networking/topology.png)
+![Current UniFi Topology](http://kurtz.es/tenth/networking/topology.png)
