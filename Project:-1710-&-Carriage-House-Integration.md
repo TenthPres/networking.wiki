@@ -19,10 +19,11 @@ Future projects may install network jacks in the Carriage House (which had all s
 ## Hardware Purchases Needed
 * Fiber, including installation and terminations.
 * 1 <strike>3</strike> US-48-750 Switches.  (Two for 1710, the other to replace the undersized unit in catacombs, which will then move to the Carriage House.  Two of the three needed are already purchased.)
-* 2 Fiber patch panels (one for Delancey, the other for Carriage house)
+* 2 Fiber patch panels (one for Delancey, the other for Carriage house.  Possibly included with fiber install.)
 * 2 pairs of SFP-fiber interfaces (Delancey-Carriage and Carriage-Ten)
 * 1 pair of SFP+-fiber interfaces. (Delancey-Ten)
 * Fiber patch cables
-* 5 Wireless Access points (Four for 1710; one for Carriage house)
+* 5 Wireless Access points (four for 1710; one for Carriage house)
 * <strike>1 copper SFP+ patch cable</strike> (Already Purchased)
 * <strike>96 Cat6 Patch cables</strike> (Already Purchased)
+* 1 more switch to finish off 1710 ports (size/model TBD) + patch cables for it
