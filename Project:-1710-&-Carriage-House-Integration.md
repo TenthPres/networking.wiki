@@ -26,4 +26,4 @@ Future projects may install network jacks in the Carriage House (which had all s
 * 5 Wireless Access points (four for 1710; one for Carriage house)
 * <strike>1 copper SFP+ patch cable</strike> (Already Purchased)
 * <strike>96 Cat6 Patch cables</strike> (Already Purchased)
-* 1 more switch to finish off 1710 ports (size/model TBD) + Cat6 and SFP+ patch cables for it
+* 1 more switch to finish off 1710 ports (size/model TBD), as well as Cat6 and SFP+ patch cables for it
