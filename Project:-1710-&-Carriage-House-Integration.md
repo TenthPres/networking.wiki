@@ -10,10 +10,10 @@ Future projects may install network jacks in the Carriage House (which had all s
 
 ## Project Components
 * Installation of new fiber optic cable between Delancey and The Carriage House.  (Functionally delegated to the Building Committee)
-* Possible temporary cabling between West Tower and 1710 while waiting for installation of fiber. 
+* Possible temporary cabling between West Tower and 1710 while waiting for installation of fiber. (complete)
 * Retermination and rehabilitation of existing fiber optic cable between The Carriage House and 1710. 
 * Purchase and installation of a new network switch in The Carriage House
-* Replacement of existing network switches in 1710.
+* Replacement of existing network switches in 1710. (complete)
 * Purchase and installation of wireless access points throughout 1710 and The Carriage House
 
 ## Hardware Purchases Needed
