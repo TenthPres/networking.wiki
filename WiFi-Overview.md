@@ -17,11 +17,3 @@ Tenth-owned computers connect to this network automatically, and are mapped to t
 Most staff members should only connect personal devices to this network if absolutely necessary.  That is, if they *must* connect to the printers, or *must* access network resources.  If staff just wants internet access on a personal device, they should connect to the public network instead. 
 
 This SSID should, however, be used by residents for their personal devices.  Residents will be authenticated by their user credentials and are mapped to the Resident VLAN, which is separate from the Staff VLAN. 
-
-## Kurtz Tech (The Tech Network; currently the uplink to 1710)
-
-This is a secure network intended for Tenth Tech purposes.  
-
-There was a time when this was the only network functioning reliably.  Thus, it has been somewhat adopted by staff, and is used as the wireless link to 1710.  However, this network doesn't afford access to network resources and simply isn't meant to be used for non-tech purposes. 
-
-Once 1710 is no longer using a wireless uplink, this network will be eliminated, and its function will be blended into the Tenth Staff SSID, with tenth-owned tech devices and tech users mapped to the Tech VLAN.
