@@ -1,7 +1,5 @@
 ## Justification
-For the last several months, staff members and, more recently, residents in 1710 have been depending on a hacked together solution that was only meant to last a few weeks.  
-
-In the current system, a consumer router running DD-WRT in Enrique's office is connecting wirelessly to an access point in the West Tower of the Sanctuary, running its own NAT, and passing that onto the existing network infrastructure within that building.  
+With the purchase of 1710 and especially with moving offices into this space, bringing its networking into connection with and the standards of the rest of the campus is important for the staff and residents who work and live there respectively. 
 
 ## Project Scope
 This project seeks to connect existing network jacks in 1710 to the main church network, and deploy wireless access points to existing cables in 1710. 
