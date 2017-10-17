@@ -6,7 +6,7 @@
 | Phones        | --              | *doesn't matter* | 200   |   |
 | Public        | Tenth           | 10.30.0.1/16     | 30    |   |
 | Residents     | Tenth Residents | 10.40.0.10/24    | 40    | SSID to be merged into Tenth Staff  |
-| Tech          | Kurtz           | 10.20.0.100/22   | 20    | SSID to be merged into Tenth Staff  |
+| Tech          | Tenth Staff     | 10.20.0.100/22   | 20    | VLAN assigned to wireless clients dynamically  |
 | Tech ACE Ex1  | --              | --               | 201   | Reserved for Sanctuary Sound System backhaul  |
 | Tech ACE Ex2  | --              | --               | 202   | Reserved for Sanctuary Sound System backhaul  |
 | Tech ACE Mix  | --              | --               | 203   | Reserved for Sanctuary Sound System backhaul  |
