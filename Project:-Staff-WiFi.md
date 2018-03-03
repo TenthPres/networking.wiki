@@ -1,3 +1,5 @@
+This project is complete.  Tenth-owned computers connect to Tenth Staff wifi automatically. 
+
 ## Justification
 Before this project, there was no organized WiFi at Tenth.  This lack caused staff members to bring in consumer routers of widely variable varieties, with varying degrees of security settings.  Functionally, this introduced a security vulnerability by making the Tenth office network as secure as the least secure router.
 
